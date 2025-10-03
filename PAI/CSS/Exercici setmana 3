@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <img src="c:\Users\nil897\Downloads\logo pixar.webp"
+    </header>
+    <nav>
+        <ul>
+            <li>Feature Films</li>
+            <li>Short Films</li>
+            <li>Technology</li>
+            <li>Careers</li>
+            <li>Extras</li>
+            <li>About</li>
+        </ul>
+    </nav>
+    <section>
+        <p>Section area</p>
+    </section>
+    <footer>
+        
+    </footer>
+</body>
+</html>

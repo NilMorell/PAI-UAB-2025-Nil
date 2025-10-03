@@ -1,0 +1,12 @@
+h1{
+    font-family: cambria;
+    font-weight: normal;
+}
+nav ul li{
+    display: inline;
+    padding-left: 20px;
+}
+header{
+    width: 20%
+    ;
+}
