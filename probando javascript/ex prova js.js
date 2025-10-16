@@ -8,5 +8,5 @@ a = a + c;
 b = 4;
 c = c + 3 - b + 2;
 console.log(a,b,c);
-alert(a + "," + b + c);
+alert(a + "," + b + "," + c);
 // a = 18, b = 4, c = 24
